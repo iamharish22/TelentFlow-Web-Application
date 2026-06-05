@@ -1,0 +1,6 @@
+{
+  "name": "Job Application Portal",
+  "description": "A premium glassmorphic job application wizard and HR recruitment dashboard with real-time analytics, file uploads, and status management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
